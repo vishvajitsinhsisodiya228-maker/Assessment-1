@@ -1,0 +1,19 @@
+CREATE DATABASE upiwallet;
+
+CREATE TABLE users(
+id INT PRIMARY KEY AUTO_INCREMENT,
+username VARCHAR(50),
+password VARCHAR(50),
+name VARCHAR(100),
+upi_id VARCHAR(100),
+balance DECIMAL(12,2)
+);
+
+CREATE TABLE transactions(
+id INT PRIMARY KEY AUTO_INCREMENT,
+sender_id INT,
+receiver_id INT,
+amount DECIMAL(12,2),
+status VARCHAR(20),
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

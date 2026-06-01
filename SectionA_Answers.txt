@@ -1,0 +1,20 @@
+TOPS Technologies - Assessment Answers
+
+Section A
+
+1. Java Runtime enables platform independence through JVM. Java code is compiled into bytecode, and JVM executes it on Windows, Linux, or macOS.
+
+2. Money transfers require precision handling. BigDecimal is preferred over double because it avoids floating-point rounding errors.
+
+3. Transfer validation checks:
+- Sender exists
+- Receiver exists
+- Amount > 0
+- Sufficient balance available
+- Sender and receiver are different
+
+4. Loops are used to generate monthly summaries by iterating through transaction records and calculating totals.
+
+5. Collections like ArrayList are suitable because transaction records are dynamic and can grow at runtime.
+
+6. Polymorphism allows different payment methods (BankTransfer, WalletBalance) to implement the same PaymentMethod interface differently.
